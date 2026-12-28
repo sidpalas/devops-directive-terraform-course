@@ -10,11 +10,11 @@ https://www.terraform.io/cloud
 
 `./terraform-cloud-backend/main.tf`
 
-### AWS S3 + Dynamo DB
+### AWS S3 
 
 Steps to initialize backend in AWS and manage it with Terraform:
 
-1) Use config from `./aws-backend/` (init, plan, apply) to provision s3 bucket and dynamoDB table with local state
+1) Use config from `./aws-backend/` (init, plan, apply) to provision s3 bucket with local state
 2) Uncomment the remote backend configuration
 3) Reinitialize with `terraform init`:
 
@@ -28,7 +28,7 @@ Do you want to copy existing state to the new backend?
   Enter a value: yes 
 ```
 
-Now the S3 bucket and dynamoDB table are mam and are able to be used as the state backend!
+Now the S3 bucket is mam and able to be used as the state backend!
 
 ## Web-App
 
